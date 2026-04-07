@@ -1,0 +1,26 @@
+{
+  "top_to_door2": {
+    "val_med_px": 130.0455,
+    "train_med_px": 162.6877,
+    "best_model": "KRR-RBF",
+    "best_params": {
+      "alpha": "0.1",
+      "gamma": "5.0"
+    },
+    "cv_med_px": 175.9385,
+    "n_train_points": 3835,
+    "n_val_points": 1034
+  },
+  "bottom_to_door2": {
+    "val_med_px": 141.4421,
+    "train_med_px": 137.3931,
+    "best_model": "KRR-RBF",
+    "best_params": {
+      "alpha": "0.1",
+      "gamma": "5.0"
+    },
+    "cv_med_px": 144.3641,
+    "n_train_points": 3369,
+    "n_val_points": 970
+  }
+}

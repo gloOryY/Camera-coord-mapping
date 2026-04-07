@@ -1,0 +1,18 @@
+cd C:\Users\1\Desktop\test-task
+
+@"
+# виртуальное окружение
+.venv/
+
+# большие файлы модели
+solution/artifacts/
+
+# кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# данные (слишком большие для гита)
+train/
+val/
+"@ | Out-File -Encoding utf8 .gitignore
